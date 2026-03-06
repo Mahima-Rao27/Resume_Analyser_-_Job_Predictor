@@ -1,0 +1,9 @@
+streamlit
+pandas
+scikit-learn
+pdfplumber
+plotly
+fpdf2
+requests
+joblib
+numpy
